@@ -28,11 +28,12 @@ Objects that control something else or get controlled by something all have a `p
 * `8`: White
 
 # Objects
+## Identifiers
 The objects are divided into different groups: "Chars" and "Objects". The "Chars" contain everything related to the characters, the spawns, doors and the diamonds. However, the "Objects" are divided between "Objects" and "Large objects" in the tile-set files.
 
 Almost all objects are identified by their `gid` attribute, with a few notable exceptions. The moving platforms and the hanging platforms are defined by their `type` attribute.
 
-## "Chars"
+### Chars
 * `16`: Spawn FB
 * `17`: Spawn WG
 * `18`: Door FB
@@ -44,7 +45,7 @@ Almost all objects are identified by their `gid` attribute, with a few notable e
 
 **NOTE:** The FBWG (Fireboy AND Watergirl) diamond is not found in the original levels, but is still fully functional. This diamond appears as a regular diamond, but split vertically through the middle. Both characters are able to collect this diamond.
 
-## Objects
+### Objects
 * `24`: Button
 * `25`: Lever (off-position is left)
 * `26`: Lever (off-position is right)
@@ -60,3 +61,48 @@ Almost all objects are identified by their `gid` attribute, with a few notable e
 * `39`: Wind generator
 * `40`: Portal (white side on the left)
 * `41`: Portal (white side on the right)
+
+## Templates
+Listed below are templates for how objects are represented in the game file.
+
+### Char
+```json
+{
+   "gid":0,
+   "height":0,
+   "id":0,
+   "name":"",
+   "rotation":0,
+   "type":"",
+   "visible":true,
+   "width":0,
+   "x":0,
+   "y":0
+}
+```
+
+### Objects
+```json
+{
+   "gid": 0,
+   "height": 0,
+   "id": 0,
+   "name": "",
+   "properties": {
+     "dx": 0,
+     "dy": 0,
+     "group": 0
+   },
+   "propertytypes": {
+     "dx": "int",
+     "dy":" int",
+     "group": "int"
+   },
+   "rotation": 0,
+   "type": "",
+   "visible": true,
+   "width": 0,
+   "x": 0,
+   "y": 0
+}
+```
