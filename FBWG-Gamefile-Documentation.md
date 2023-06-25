@@ -62,6 +62,20 @@ Almost all objects are identified by their `gid` attribute, with a few notable e
 * `40`: Portal (white side on the left)
 * `41`: Portal (white side on the right)
 
+## Multiple spawns and doors
+Whilst not appearing in the game, it is possible to have multiple spawn points (for a single character) and multiple doors. This introduces some noteworthy behavior.
+
+### Controlling the players
+All players of the same type get controlled together, they move as one. When one or multiple hits an obstacle, it will walk against it until the controller lets go. This behavior is similar to moving both characters in sync by hitting the keys at the same time.
+
+### Ending the game
+Multiple characters are in game at the same time. However, only single one (of the same type) needs to enter a door to complete the game.
+
+Conversely, all of them have to die in fluids for the game to be over.
+
+## Multiple silver diamonds
+In addition to having multiple spawns and doors, it is also possible to add multiple 'Silver' diamonds. In this case, only one needs to be collected to count the win.
+
 ## Templates
 Listed below are templates for how objects are represented in the game file.
 
