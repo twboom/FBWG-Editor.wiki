@@ -106,3 +106,4 @@ Listed below are templates for how objects are represented in the game file.
    "y": 0
 }
 ```
+**NOTE:** This is template that is build for most objects and platform. This will not work for everything. After more research we will update this to be more accurate and helpful.
