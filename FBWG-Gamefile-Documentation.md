@@ -125,6 +125,7 @@ Listed below are templates for how objects are represented in the game file.
       "max":0,
       "min":0,
       "color":"",
+      "time":0,
    },
    "propertytypes":{
       "dx": "int",
@@ -136,6 +137,7 @@ Listed below are templates for how objects are represented in the game file.
       "max":"float",
       "min":"float",
       "color":"string",
+      "time":int,
    },
    "rotation": 0,
    "type": "",
