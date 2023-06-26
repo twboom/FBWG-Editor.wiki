@@ -102,15 +102,31 @@ Listed below are templates for how objects are represented in the game file.
    "height": 0,
    "id": 0,
    "name": "",
-   "properties": {
-     "dx": 0,
-     "dy": 0,
-     "group": 0
+   "polyline":[
+      {
+         "x":0,
+         "y":0
+      },
+      {
+         "x":0,
+         "y":128
+      }
+   ],
+   "properties":{
+      "dx": 0,
+      "dy": 0,
+      "group": 0,
+      "barWidth":0,
+      "density":0,
+      "fullRotation":false,
    },
-   "propertytypes": {
-     "dx": "int",
-     "dy":" int",
-     "group": "int"
+   "propertytypes":{
+      "dx": "int",
+      "dy":" int",
+      "group": "int",
+      "barWidth":"float",
+      "density":"float",
+      "fullRotation":"bool",
    },
    "rotation": 0,
    "type": "",
