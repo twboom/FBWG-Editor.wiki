@@ -105,11 +105,11 @@ Listed below are templates for how objects are represented in the game file.
    "polyline":[
       {
          "x":0,
-         "y":0
+         "y":0,
       },
       {
          "x":0,
-         "y":128
+         "y":0,
       }
    ],
    "properties":{
