@@ -31,8 +31,6 @@ Objects that control something else or get controlled by something all have a `p
 ## Identifiers
 The objects are divided into different groups: "Chars" and "Objects". The "Chars" contain everything related to the characters, the spawns, doors and the diamonds. However, the "Objects" are divided between "Objects" and "Large objects" in the tile-set files.
 
-Almost all objects are identified by their `gid` attribute, with a few notable exceptions. The moving platforms and the hanging platforms are defined by their `type` attribute.
-
 ### Chars
 * `16`: Spawn FB
 * `17`: Spawn WG
@@ -62,9 +60,11 @@ Almost all objects are identified by their `gid` attribute, with a few notable e
 * `40`: Portal (white side on the left)
 * `41`: Portal (white side on the right)
 
-* Platform, type = "platform"
-* Slider, type = "slider"
-* Hanger, type = "hanging"
+#### Exceptions
+Some objects are not identified by a `gid` attribute, but with a `type` attribute.
+* `platform`: Moving platform
+* `hanging`: Hanging platform (hanged from chain)
+* `slider`: Slider (to control mirrors)
 
 ## Multiple spawns and doors
 Whilst not appearing in the game, it is possible to have multiple spawn points (for a single character) and multiple doors. This introduces some noteworthy behavior.
@@ -138,7 +138,7 @@ Listed below are templates for how objects are represented in the game file.
       "max": "float",
       "min": "float",
       "color": "string",
-      "time": int,
+      "time": "int",
    },
    "rotation": 0,
    "type": "",
