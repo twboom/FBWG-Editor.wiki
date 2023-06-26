@@ -62,6 +62,9 @@ Almost all objects are identified by their `gid` attribute, with a few notable e
 * `40`: Portal (white side on the left)
 * `41`: Portal (white side on the right)
 
+* Platform, type = "platform"
+* Slider, type = "slider"
+
 ## Multiple spawns and doors
 Whilst not appearing in the game, it is possible to have multiple spawn points (for a single character) and multiple doors. This introduces some noteworthy behavior.
 
