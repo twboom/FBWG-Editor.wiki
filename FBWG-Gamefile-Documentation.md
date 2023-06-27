@@ -47,7 +47,7 @@ The objects are divided into different groups: "Chars" and "Objects". The "Chars
 * `24`: Button
 * `25`: Lever (off-position is left)
 * `26`: Lever (off-position is right)
-* `27`: Box (normal weight, light gray)
+* `28`: Box (normal weight, light gray)
 * `29`: Light transmitter
 * `30`: Rotating mirror box
 * `31`: Light receiver
