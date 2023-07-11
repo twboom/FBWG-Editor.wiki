@@ -13,6 +13,7 @@ The tile layer has a `data` attribute which is a large array. This array consist
 * `6`: Water
 * `7`: Lava
 * `8`: Acid
+* `15`: Ice
 
 **NOTE:** The edges of fluids are figured out by the rendering engine. The first and last of a fluid type in the level file will get a sloped edge when rendered.
 
